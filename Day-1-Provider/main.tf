@@ -17,6 +17,6 @@ resource "aws_vpc" "my_vpc" {
 }
 
 resource "aws_s3_bucket" "demo_bucket" {
-  bucket = "my-demo-bucket-123456789"
+  bucket = "my-demo-bucket-9762780290123"
 
 }
